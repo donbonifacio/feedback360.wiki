@@ -1,0 +1,1 @@
+Hard skills, soft skills, project commitment, contribution to company, proficiency - http://www.chartjs.org/docs/latest/charts/radar.html
